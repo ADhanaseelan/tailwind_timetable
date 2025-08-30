@@ -1,0 +1,98 @@
+.staff-table-container {
+  padding: 30px;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.staff-controls {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  justify-content: center;
+}
+
+.staff-controls input {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #003366;
+  border-radius: 4px;
+  width: 250px;
+  color: #003366;
+}
+
+.staff-controls button {
+  background-color: #003366;
+  color: white;
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.staff-controls button:hover {
+  background-color: #002244;
+}
+
+.staff-timetable {
+  border-collapse: collapse;
+  min-width: 700px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.staff-timetable th,
+.staff-timetable td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  height: 50px;
+  min-width: 80px;
+}
+
+.staff-timetable thead {
+  background-color: #003366;
+  color: white;
+}
+
+.staff-day-header {
+  font-weight: bold;
+  background-color: #003366;
+  color: white;
+}
+
+.staff-button-group {
+  margin-top: 20px;
+}
+
+.staff-export-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  color: white;
+  background-color: #007acc;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.staff-export-btn:hover {
+  background-color: #005fa3;
+}
+
+.staff-error {
+  color: red;
+  font-weight: bold;
+}
+.staff-export-btn2{
+  padding: 10px 20px;
+  font-size: 16px;
+  color: white;
+  background-color: #003366;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
