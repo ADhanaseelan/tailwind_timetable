@@ -1,8 +1,9 @@
-﻿using Timetablegenerator.Connection;
+﻿using Microsoft.EntityFrameworkCore;
+using Timetablegenerator.Connection;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
+// Add services to the container
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
@@ -11,19 +12,21 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowFrontend", policy =>
     {
-        policy.WithOrigins("http://localhost:5173")  // Only allow frontend
+        policy.WithOrigins("http://localhost:5173")  // Frontend URL
               .AllowAnyHeader()
-              .AllowAnyMethod();
-        // Add .AllowCredentials() here if you're using cookies or auth headers
+              .AllowAnyMethod()
+              .AllowCredentials();  // Add only if using cookies/auth headers
     });
 });
 
-// ✅ Register DatabaseConnection for DI
-builder.Services.AddSingleton<DatabaseConnection>(provider =>
+// Register DatabaseConnection (Scoped is safer than Singleton)
+builder.Services.AddScoped<DatabaseConnection>(provider =>
 {
     var config = provider.GetRequiredService<IConfiguration>();
     return new DatabaseConnection(config);
 });
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 var app = builder.Build();
 
@@ -34,13 +37,13 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
-app.UseHttpsRedirection();
+// Redirect to HTTPS only outside of development
+if (!app.Environment.IsDevelopment())
+{
+    app.UseHttpsRedirection();
+}
 
-// ✅ Apply CORS before routing
 app.UseCors("AllowFrontend");
-
 app.UseAuthorization();
-
 app.MapControllers();
-
 app.Run();
