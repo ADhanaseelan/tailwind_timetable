@@ -29,7 +29,7 @@ namespace YourNamespace.Controllers
 
                 var query = @"
         SELECT username,role 
-        FROM login
+        FROM ""Logins""
         WHERE username = @username AND password = @password
     ";
 
