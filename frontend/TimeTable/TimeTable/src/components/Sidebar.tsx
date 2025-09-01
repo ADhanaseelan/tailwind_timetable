@@ -47,7 +47,7 @@ const Sidebar: React.FC<SidebarProps> = ({ setActivePage, role }) => {
     return () => clearInterval(intervalId);
   }, []);
 
-  return (
+  return ( 
     <div className="sidebar">
       {/* DEPARTMENT */}
       <div className="menu-item" onClick={() => toggleMenu('department')}>
@@ -174,3 +174,4 @@ const Sidebar: React.FC<SidebarProps> = ({ setActivePage, role }) => {
 };
 
 export default Sidebar;
+
