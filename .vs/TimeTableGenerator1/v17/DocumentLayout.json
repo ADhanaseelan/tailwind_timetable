@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SIH\\timetable\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|d:\\sih\\timetable\\timetablegenerator1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|solutionrelative:timetablegenerator1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|d:\\sih\\timetable\\timetablegenerator1\\db query\\db.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|solutionrelative:timetablegenerator1\\db query\\db.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|d:\\sih\\timetable\\timetablegenerator1\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|solutionrelative:timetablegenerator1\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|d:\\sih\\timetable\\timetablegenerator1\\controllers\\labcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|solutionrelative:timetablegenerator1\\controllers\\labcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|d:\\sih\\timetable\\timetablegenerator1\\controllers\\staffdatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|solutionrelative:timetablegenerator1\\controllers\\staffdatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|d:\\sih\\timetable\\timetablegenerator1\\connection\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|solutionrelative:timetablegenerator1\\connection\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|d:\\sih\\timetable\\timetablegenerator1\\connection\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|solutionrelative:timetablegenerator1\\connection\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|d:\\sih\\timetable\\timetablegenerator1\\connection\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|solutionrelative:timetablegenerator1\\connection\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|d:\\sih\\timetable\\timetablegenerator1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|solutionrelative:timetablegenerator1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|d:\\sih\\timetable\\timetablegenerator1\\efcoresetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|solutionrelative:timetablegenerator1\\efcoresetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|d:\\sih\\timetable\\timetablegenerator1\\controllers\\staffrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A297CA7-E9A5-4D0E-9F83-CD01FB4A8196}|TimeTableGenerator1\\Timetablegenerator.csproj|solutionrelative:timetablegenerator1\\controllers\\staffrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "db.txt",
+              "DocumentMoniker": "D:\\SIH\\timetable\\TimeTableGenerator1\\db query\\db.txt",
+              "RelativeDocumentMoniker": "TimeTableGenerator1\\db query\\db.txt",
+              "ToolTip": "D:\\SIH\\timetable\\TimeTableGenerator1\\db query\\db.txt",
+              "RelativeToolTip": "TimeTableGenerator1\\db query\\db.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-01T14:41:47.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LabController.cs",
+              "DocumentMoniker": "D:\\SIH\\timetable\\TimeTableGenerator1\\Controllers\\LabController.cs",
+              "RelativeDocumentMoniker": "TimeTableGenerator1\\Controllers\\LabController.cs",
+              "ToolTip": "D:\\SIH\\timetable\\TimeTableGenerator1\\Controllers\\LabController.cs",
+              "RelativeToolTip": "TimeTableGenerator1\\Controllers\\LabController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T14:38:16.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "staffdataController.cs",
+              "DocumentMoniker": "D:\\SIH\\timetable\\TimeTableGenerator1\\Controllers\\staffdataController.cs",
+              "RelativeDocumentMoniker": "TimeTableGenerator1\\Controllers\\staffdataController.cs",
+              "ToolTip": "D:\\SIH\\timetable\\TimeTableGenerator1\\Controllers\\staffdataController.cs",
+              "RelativeToolTip": "TimeTableGenerator1\\Controllers\\staffdataController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T14:38:15.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SIH\\timetable\\TimeTableGenerator1\\Program.cs",
+              "RelativeDocumentMoniker": "TimeTableGenerator1\\Program.cs",
+              "ToolTip": "D:\\SIH\\timetable\\TimeTableGenerator1\\Program.cs",
+              "RelativeToolTip": "TimeTableGenerator1\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T09:01:28.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StaffRequest.cs",
+              "DocumentMoniker": "D:\\SIH\\timetable\\TimeTableGenerator1\\Controllers\\StaffRequest.cs",
+              "RelativeDocumentMoniker": "TimeTableGenerator1\\Controllers\\StaffRequest.cs",
+              "ToolTip": "D:\\SIH\\timetable\\TimeTableGenerator1\\Controllers\\StaffRequest.cs",
+              "RelativeToolTip": "TimeTableGenerator1\\Controllers\\StaffRequest.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T13:59:44.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\SIH\\timetable\\TimeTableGenerator1\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "TimeTableGenerator1\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\SIH\\timetable\\TimeTableGenerator1\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "TimeTableGenerator1\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T09:46:11.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\SIH\\timetable\\TimeTableGenerator1\\appsettings.json",
+              "RelativeDocumentMoniker": "TimeTableGenerator1\\appsettings.json",
+              "ToolTip": "D:\\SIH\\timetable\\TimeTableGenerator1\\appsettings.json",
+              "RelativeToolTip": "TimeTableGenerator1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-31T08:56:42.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "D:\\SIH\\timetable\\TimeTableGenerator1\\Connection\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "TimeTableGenerator1\\Connection\\DatabaseConnection.cs",
+              "ToolTip": "D:\\SIH\\timetable\\TimeTableGenerator1\\Connection\\DatabaseConnection.cs",
+              "RelativeToolTip": "TimeTableGenerator1\\Connection\\DatabaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T08:37:03.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "D:\\SIH\\timetable\\TimeTableGenerator1\\Connection\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "TimeTableGenerator1\\Connection\\AppDbContextFactory.cs",
+              "ToolTip": "D:\\SIH\\timetable\\TimeTableGenerator1\\Connection\\AppDbContextFactory.cs",
+              "RelativeToolTip": "TimeTableGenerator1\\Connection\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T08:36:52.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\SIH\\timetable\\TimeTableGenerator1\\Connection\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TimeTableGenerator1\\Connection\\AppDbContext.cs",
+              "ToolTip": "D:\\SIH\\timetable\\TimeTableGenerator1\\Connection\\AppDbContext.cs",
+              "RelativeToolTip": "TimeTableGenerator1\\Connection\\AppDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwv0IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:18:43.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EfCoreSetup.cs",
+              "DocumentMoniker": "D:\\SIH\\timetable\\TimeTableGenerator1\\EfCoreSetup.cs",
+              "RelativeDocumentMoniker": "TimeTableGenerator1\\EfCoreSetup.cs",
+              "ToolTip": "D:\\SIH\\timetable\\TimeTableGenerator1\\EfCoreSetup.cs",
+              "RelativeToolTip": "TimeTableGenerator1\\EfCoreSetup.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAA0wIMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:15:21.848Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
